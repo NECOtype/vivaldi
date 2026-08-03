@@ -1,7 +1,7 @@
 <div align="center">
   <img height="80" alt="icon" src="https://github.com/vague-theme/vague/blob/main/assets/icon.png?raw=true" />
   <h1>Vague for <a href="https://vivaldi.com">Vivaldi</a></h1>
-  <img width="1837" height="1223" alt="image" src="https://github.com/user-attachments/assets/895773da-91ab-4fe6-9e7b-38d5472755bb" alt="vivaldi-preview.png" />
+  <img width="1920" height="1440" alt="vivaldi-theme" src="https://github.com/user-attachments/assets/8472eca5-f883-44c2-b8e2-b8f44e576ee3" />
 </div>
 
 ## Usage
